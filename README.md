@@ -4,6 +4,8 @@ I design products people can actually use — in English and Spanish. Founder, r
 
 **Portfolio:** [arturouxd.github.io](https://arturouxd.github.io/) · **LinkedIn:** [arturo-garate](https://www.linkedin.com/in/arturo-garate) · **Email:** arturo@elnomad.com
 
+[![Anthropic AI Fluency certified](https://img.shields.io/badge/Anthropic-AI%20Fluency%20certified-D97757?style=flat-square)](https://academy.claude.com/verify/360e925ec711c1bd884db1d792d8a40a)
+
 ## Selected work
 
 - **[Write Local](https://arturouxd.github.io/write-local/)** — a live AI tool, still in development, that localizes Spanish by place, not just by language. In a 30-case test it lifted Claude from 53/60 to 58/60. [Code](https://github.com/arturouxd/write-local)
